@@ -1,0 +1,2 @@
+# Spring-runMethod-Banner-Runners
+In this project demonstrated the SpringApplication.run() method in starter class and how to change the banner text and use of runners as well. Runner which are called by run() method at last, in runners logic will execute only once when application starts.
